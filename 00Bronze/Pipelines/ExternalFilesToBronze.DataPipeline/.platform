@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataPipeline",
+    "displayName": "ExternalFilesToBronze"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "bbf6ab6a-55a6-4076-bddd-0d0be2c716e8"
+  }
+}

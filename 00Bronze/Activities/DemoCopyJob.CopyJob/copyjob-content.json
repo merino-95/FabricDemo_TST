@@ -1,0 +1,89 @@
+{
+  "properties": {
+    "jobMode": "Batch",
+    "source": {
+      "type": "DelimitedText",
+      "connectionSettings": {
+        "type": "Lakehouse",
+        "typeProperties": {
+          "workspaceId": "c5f62be6-7b28-48d7-a534-aa778344c05c",
+          "artifactId": "623fdbf5-a89d-449a-a93f-2a88f47f1b47",
+          "rootFolder": "Files"
+        },
+        "externalReferences": {
+          "connection": "fef49671-8604-48e6-9e8e-5ef68dd2267a"
+        }
+      }
+    },
+    "destination": {
+      "type": "Parquet",
+      "connectionSettings": {
+        "type": "Lakehouse",
+        "typeProperties": {
+          "workspaceId": "00000000-0000-0000-0000-000000000000",
+          "artifactId": "4929dcda-6c0f-485f-adc6-aab569179ad1",
+          "rootFolder": "Files"
+        },
+        "externalReferences": {
+          "connection": "fef49671-8604-48e6-9e8e-5ef68dd2267a"
+        }
+      }
+    },
+    "policy": {
+      "timeout": "0.12:00:00",
+      "retry": 0
+    }
+  },
+  "activities": [
+    {
+      "id": "667963df-237d-4552-b2db-5fca68694c41",
+      "properties": {
+        "source": {
+          "datasetSettings": {
+            "location": {
+              "type": "LakehouseLocation",
+              "fileName": "olist_customers_dataset.csv",
+              "folderPath": "Raw data"
+            },
+            "columnDelimiter": ",",
+            "rowDelimiter": "\n",
+            "escapeChar": "\\",
+            "firstRowAsHeader": true,
+            "multiline": true,
+            "quoteChar": "\""
+          },
+          "storeSettings": {
+            "recursive": true,
+            "enablePartitionDiscovery": false
+          },
+          "formatSettings": {}
+        },
+        "destination": {
+          "datasetSettings": {
+            "location": {
+              "type": "LakehouseLocation",
+              "folderPath": "CopyJob"
+            },
+            "compressionCodec": "snappy"
+          },
+          "storeSettings": {
+            "copyBehavior": "FlattenHierarchy"
+          },
+          "formatSettings": {
+            "enableVertiParquet": true
+          }
+        },
+        "enableStaging": false,
+        "translator": {
+          "type": "TabularTranslator"
+        },
+        "typeConversionSettings": {
+          "typeConversion": {
+            "allowDataTruncation": true,
+            "treatBooleanAsNumber": false
+          }
+        }
+      }
+    }
+  ]
+}

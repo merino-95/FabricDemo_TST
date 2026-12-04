@@ -1,0 +1,35 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "Dataflow",
+  "queryGroups": [],
+  "documentLocale": "en-US",
+  "queriesMetadata": {
+    "olist_customers_dataset csv": {
+      "queryId": "cb7f4857-2ebb-440b-abba-4719f2945e6f",
+      "queryName": "olist_customers_dataset csv",
+      "loadEnabled": false
+    },
+    "olist_customers_dataset csv_DataDestination": {
+      "queryId": "ac86208d-af7c-4b7f-9af6-2fa39f00031a",
+      "queryName": "olist_customers_dataset csv_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "olist_customers_dataset csv_DataDestinationTransform": {
+      "queryId": "34ed6146-010d-4ba4-966d-a71835a4337c",
+      "queryName": "olist_customers_dataset csv_DataDestinationTransform",
+      "isHidden": true,
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "Lakehouse",
+      "kind": "Lakehouse",
+      "connectionId": "{\"ClusterId\":\"f6f9a772-52f9-488b-ad48-e8312f52d89e\",\"DatasourceId\":\"fef49671-8604-48e6-9e8e-5ef68dd2267a\"}"
+    }
+  ]
+}

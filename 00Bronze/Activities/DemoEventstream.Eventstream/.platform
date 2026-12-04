@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Eventstream",
+    "displayName": "DemoEventstream"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "9f518d1c-3fd0-8f7d-4c46-73d4c1617b57"
+  }
+}
